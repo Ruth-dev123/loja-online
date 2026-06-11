@@ -1,0 +1,434 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #b003e5;
+}
+
+header {
+  background-color: #b52389;
+  color: #ecedef;
+  padding: 1em;
+  text-align: center;
+}
+.profile-img{
+  width: 100px;
+  height: 100px; 
+  border-radius:50%; 
+  object-fit: cover;
+border: 3px solid rgba(255, 119, 0, 0.491); 
+ 
+
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: #f2f2f4;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2em;
+}
+
+#produtos {
+  background-color: #000000;
+  padding: 1em;
+  border: 1px solid #9f1717;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#lista-produtos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.produto {
+  margin-bottom: 20px;
+  padding: 1em;
+  border: 1px solid #da0808;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(202, 143, 214, 0.1);
+  color: #cb1c1c;
+}
+
+.produto img {
+  width: 300px;
+  height: 300px;
+  margin-right: 20px;
+  border-radius: 10px;
+
+}
+
+body{
+  background-color: #eee9ef;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  border: #c4c0c0;
+  border-radius: 10px;
+}
+
+.menu h1{
+  position: sticky;
+  top:0;
+  background-color: rgb(210, 11, 224);
+  padding: 15px;
+  text-align: center;
+  z-index: 1000;
+}
+
+.rodape{
+  color: #0b080c;
+}
+
+.rodape a{
+  width: 300px;
+  height: 300px;
+  margin-right: 20px;
+  border-radius: 10px;
+}
+
+button.comprar {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.comprar:hover {
+  background-color: #3e8e41;
+}
+
+button.comprar {
+  background-color: #5f935f;
+  color: #f2eded;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.comprar:hover {
+  background-color: #000000;
+}
+
+#mensagem-compra {
+  background-color: #dff0d8;
+  color: #3c763d;
+  padding: 20px;
+  border: 1px solid #d6e9c6;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* onde vamos digetar a compra*/
+input{
+  width: 300px;
+  height: 100px;
+  background-color: #fffcfc;
+  text-align: center;
+}
+
+.fornecedores {
+  text-align: center;
+  
+ 
+}
+
+.fornecedor {
+  margin-bottom: 20px;
+}
+
+.fornecedor img {
+  display: block;
+  margin: 0 auto; 
+}
+
+.fornecedor h1 {
+  margin-top: 10px;
+}
+
+/* Adições */
+.fornecedor p {
+  font-size: 18px;
+  color: #666;
+}
+
+button {
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+#mensagem-compra {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* === MELHORIAS ADICIONADAS === */
+
+/* Imagens maiores, bordadas e centralizadas */
+.profile-img {
+  width: 150px !important;
+  height: 150px !important;
+  border: 4px solid #ff0055 !important;
+  box-shadow: 0 0 20px rgba(255, 0, 85, 0.6);
+  display: block;
+  margin: 15px auto;
+}
+
+.produto {
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.produto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255, 0, 85, 0.4);
+}
+
+.produto img {
+  width: 350px !important;
+  height: 350px !important;
+  margin: 0 auto !important;
+  display: block;
+  border: 3px solid #ff0055;
+  box-shadow: 0 0 15px rgba(255, 0, 85, 0.5);
+}
+
+/* Estilo brilhante para informações da loja */
+.info-loja {
+  background: linear-gradient(135deg, #ff0055, #b003e5);
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  box-shadow: 0 0 30px rgba(255, 0, 85, 0.7);
+  text-align: center;
+  animation: brilho 2s infinite alternate;
+}
+
+@keyframes brilho {
+  from { box-shadow: 0 0 20px rgba(255, 0, 85, 0.7); }
+  to { box-shadow: 0 0 40px rgba(255, 0, 85, 1), 0 0 60px rgba(176, 3, 229, 0.8); }
+}
+
+.info-loja h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Página de produtos mais linda */
+#produtos {
+  background: linear-gradient(45deg, #1a1a1a, #2d2d2d) !important;
+  border: 2px solid #ff0055 !important;
+  box-shadow: 0 0 30px rgba(255, 0, 85, 0.6) !important;
+}
+
+#produtos h2 {
+  color: #ff0055;
+  text-align: center;
+  font-size: 32px;
+  text-shadow: 0 0 10px #ff0055;
+}
+
+/* Luz brilhante de boas-vindas */
+.boas-vindas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeOut 3s forwards;
+}
+
+.boas-vindas h1 {
+  color: #fff;
+  font-size: 50px;
+  text-shadow: 0 0 20px #ff0055, 0 0 40px #ff0055, 0 0 60px #ff0055;
+  animation: piscar 0.5s infinite alternate;
+}
+
+@keyframes piscar {
+  from { opacity: 1; text-shadow: 0 0 20px #ff0055, 0 0 40px #ff0055; }
+  to { opacity: 0.8; text-shadow: 0 0 30px #ff0055, 0 0 60px #ff0055, 0 0 80px #b003e5; }
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+/* Botão comprar mais bonito */
+#comprar-btn {
+  background: linear-gradient(45deg, #ff00a2, #b003e5) !important;
+  border: none !important;
+  border-radius: 15px !important;
+  color: white !important;
+  font-weight: bold;
+  box-shadow: 0 0 20px rgba(255, 0, 85, 0.8) !important;
+  margin: 20px auto !important;
+  display: block !important;
+  float: none !important;
+}
+
+/* Produto selecionado fica mais visível */
+.produto.selecionado {
+  border: 4px solid #00ff88 !important;
+  box-shadow: 0 0 25px rgba(0, 255, 136, 0.8) !important;
+  transform: scale(1.02);
+}
+/* === SÓ ADIÇÕES PARA FORNECEDORAS E INFO === */
+
+/* Centraliza e borda as imagens das fornecedoras */
+.fornecedores {
+  float: none !important;
+  width: 100% !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.fornecedor {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.fornecedor .profile-img {
+  width: 180px !important;
+  height: 180px !important;
+  border: 4px solid #ff00dd !important;
+  box-shadow: 0 0 25px rgba(255, 0, 179, 0.7) !important;
+  margin: 0 auto !important;
+  display: block !important;
+  object-fit: cover;
+}
+
+.fornecedor p {
+  font-size: 20px !important;
+  color: #333 !important;
+  font-weight: bold;
+  margin-top: 15px !important;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Caixa de informação extra sobre a loja */
+.sobre-loja {
+  background: linear-gradient(135deg, #b003e5, #ff0055);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin: 30px auto;
+  max-width: 900px;
+  box-shadow: 0 0 25px rgba(176, 3, 229, 0.6);
+  text-align: center;
+  clear: both;
+}
+
+.sobre-loja h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.sobre-loja p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* Deixa o botão mais bonito sem mudar o inline */
+button {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 0 15px rgba(214, 11, 11, 0.6) !important;
+  transition: 0.3s ease !important;
+}
+
+button:hover {
+  transform: scale(1.05) !important;
+  box-shadow: 0 0 25px rgba(214, 11, 200, 0.9) !important;
+}
+
+.rodape a {
+  color: white !important;
+  text-decoration: none !important;
+  font-weight: bold;
+}
+/* === CORREÇÃO DAS IMAGENS DAS FORNECEDORAS === */
+
+/* Força altura e largura boa + mostra o rosto */
+.fornecedor .profile-img {
+  width: 200px !important;
+  height: 200px !important;
+  object-fit: cover !important;
+  object-position: top center !important; /* Mostra o rosto em vez do peito */
+  border: 4px solid #ff0099 !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 20px rgba(255, 0, 85, 0.6) !important;
+  margin: 15px auto !important;
+  display: block !important;
+}
+
+/* Centraliza as fornecedoras e tira o float que quebra */
+.fornecedores {
+  float: none !important;
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+  clear: both;
+}
+
+.fornecedor {
+  text-align: center;
+}
+
+.fornecedor p {
+  font-size: 20px !important;
+  font-weight: bold !important;
+  color: #333 !important;
+  margin-top: 15px !important;
+}
